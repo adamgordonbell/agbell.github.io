@@ -6,6 +6,18 @@
 items:
 - type: podcast
   role: host
+  title: Done Is the Engine of More
+  date: '2026-12-02'
+  url: https://corecursive.com/done-is-the-engine-of-more/
+  slug: done-is-the-engine-of-more
+  description: Gwyn James quit a job she didn't believe in to work at a rocket factory, because she wanted to help build Star Trek. A few weeks after she joined the software team at Ursa Major, the new
+    director walked the factory floor and asked what would happen if that team were gone. Half said nothing would change. The other half said, "We don't have a software engineering team." So Gwyn bought
+    an eight-foot poster.
+  duration: '51:14'
+  episode_number: 125
+  source: corecursive
+- type: podcast
+  role: host
   title: Random to Whom?
   date: '2026-11-03'
   url: https://corecursive.com/random-to-whom/
