@@ -1,7 +1,7 @@
 ---
 title: "Adam Gordon Bell — Software Engineer, Podcaster, Speaker"
 title_short: "Hello!"
-description: "Developer Advocate at Temporal, host of the CoRecursive podcast, conference speaker, and writer of widely-read guides on AWK, JQ, and infrastructure tools."
+description: "Developer education at Temporal, host of the CoRecursive podcast, conference speaker, and writer of widely-read guides on AWK, JQ, and infrastructure tools."
 type: "profile"
 image: "/images/profiles/IMG_1205_web.jpg"
 high_res_image: "/images/profiles/IMG_1205.jpg"
@@ -10,7 +10,7 @@ aliases:
   - /contact/
 ---
 
-I'm Adam. I'm a software engineer and developer advocate at [Temporal](https://temporal.io/), I host the [CoRecursive podcast](https://corecursive.com/), and I speak at conferences when I have something worth saying. Based in Peterborough, Canada, working remotely since 2011.
+I'm Adam. I'm a software engineer working on developer education at [Temporal](https://temporal.io/), I host the [CoRecursive podcast](https://corecursive.com/), and I speak at conferences when I have something worth saying. Based in Peterborough, Canada, working remotely since 2011.
 
 The best way to reach me is **email** — [adam@corecursive.com](mailto:adam@corecursive.com). I read them all, though I'm sometimes slow to respond.
 

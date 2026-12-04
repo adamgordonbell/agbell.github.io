@@ -12,7 +12,7 @@ high_res_image: "/images/profiles/IMG_1177_cropped.jpg"
 square_image: "/images/profiles/adam-gordon-bell-square.jpg"
 ---
 
-Adam Gordon Bell is a software engineer and Staff Developer Advocate at [Temporal](https://temporal.io/), where he works on developer education.
+Adam Gordon Bell is a software engineer working on developer education at [Temporal](https://temporal.io/).
 
 He hosts the [CoRecursive Podcast](https://corecursive.com/) — long-form interviews with the people behind well-known systems.
 
@@ -20,7 +20,7 @@ Based in Peterborough, Canada. Working remotely since 2011. Say hello on [Bluesk
 
 ## Longer Bio
 
-Adam Gordon Bell is a software engineer and Staff Developer Advocate at [Temporal](https://temporal.io/) (since December 2026), on the developer education team.
+Adam Gordon Bell is a software engineer on the developer education team at [Temporal](https://temporal.io/) (since December 2026).
 
 He's the creator and host of the [CoRecursive Podcast](https://corecursive.com/), launched January 2018. Over 8 years and 120+ episodes, the show has built a steady audience for long-form interviews with the people behind well-known systems — SQLite, PowerShell, Mercurial, Chef, and others.
 
