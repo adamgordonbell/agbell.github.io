@@ -6,3 +6,11 @@
 # Adam workshop "Infrastructure as Code on AWS with TypeScript" (2026-05-05)
 # Description says "Adam walks through" — confirmed presenter
 Dn6WzP-6OXQ
+
+# Pulumi Delivery + Agents launch videos (2026-11-18) — Adam on camera, not named in the descriptions
+ekDcolwOHzA
+jcIr0IxjYqg
+mAMZwghM_4I
+
+# Workshop "Beyond the Cluster" (2026-11-19) — Laci Videmsky presents, Adam co-hosts
+-DXhf0UsJrc
