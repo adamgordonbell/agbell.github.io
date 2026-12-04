@@ -5,6 +5,40 @@
 
 items:
 - type: video
+  title: 'Beyond the Cluster: Orchestrating Kubernetes and Cloud Services with Pulumi'
+  date: '2026-11-19'
+  url: https://www.youtube.com/watch?v=-DXhf0UsJrc
+  slug: -DXhf0UsJrc
+  description: Your platform isn't just Kubernetes — it's the cluster plus the databases, gateways, and cloud services that live outside it. In this workshop Laci Videmsky, Solutions Architect at Pulumi,
+    runs one TypeScript program that deploys an Nginx frontend into AKS and a Lambda, API…
+  duration: '1:03:40'
+  source: youtube-pulumi
+- type: video
+  title: 'Pulumi Agents: Put Agents to Work on Your Infrastructure'
+  date: '2026-11-18'
+  url: https://www.youtube.com/watch?v=mAMZwghM_4I
+  slug: mAMZwghM_4I
+  description: When a change to your infrastructure fails, a Pulumi agent can do the investigation, report what it found, and open a pull request with the fix, all within guardrails you set.
+  duration: '2:17'
+  source: youtube-pulumi
+- type: video
+  title: 'Pulumi Delivery: Your Release Process, in Code'
+  date: '2026-11-18'
+  url: https://www.youtube.com/watch?v=jcIr0IxjYqg
+  slug: jcIr0IxjYqg
+  description: Pulumi Delivery lets you write your release process as real code, in TypeScript, right alongside your app, instead of a deploy script nobody wants to touch.
+  duration: '1:58'
+  source: youtube-pulumi
+- type: video
+  title: 'Pulumi Delivery + Agents: From Pull Request to Production, Safely'
+  date: '2026-11-18'
+  url: https://www.youtube.com/watch?v=ekDcolwOHzA
+  slug: ekDcolwOHzA
+  description: A coding agent's change fails in staging, Pulumi Delivery stops it before production, and a Pulumi agent finds the problem and opens the fix. You review it, approve the release, and decide
+    what ships.
+  duration: '2:57'
+  source: youtube-pulumi
+- type: video
   title: Who Spent All the Tokens? Per-Team AI Cost Control on Amazon Bedrock with Pulumi
   date: '2026-11-05'
   url: https://www.youtube.com/watch?v=Gw9P8Go8XEs
