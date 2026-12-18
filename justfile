@@ -32,45 +32,46 @@ stop:
 
 # Pull CoRecursive episodes → data/podcasts.yaml (additive)
 sync-corecursive:
-    @python3 scripts/sync-corecursive.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-corecursive.py
 
 # Pull CoRecursive newsletter posts from Kit → data/writing.yaml (additive)
 sync-newsletters:
-    @python3 scripts/sync-newsletters.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-newsletters.py
 
 # Pull Pulumi blog posts by Adam from ~/sandbox/docs → data/writing.yaml (additive)
 sync-pulumi-blog:
-    @python3 scripts/sync-pulumi-blog.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-pulumi-blog.py
 
 # Scrape Earthly blog posts by Adam (frozen archive) → data/writing.yaml (additive)
 sync-earthly-blog:
-    @python3 scripts/sync-earthly-blog.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-earthly-blog.py
 
 # Scrape SE Radio episodes hosted by Adam → data/podcasts.yaml (additive)
 sync-se-radio:
-    @python3 scripts/sync-se-radio.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-se-radio.py
 
 # Scrape SE Daily episodes featuring Adam → data/podcasts.yaml (additive)
 sync-se-daily:
-    @python3 scripts/sync-se-daily.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-se-daily.py
 
 # Pull EarthlyTech YouTube videos → data/videos.yaml (additive, frozen channel)
 sync-youtube-earthly:
-    @python3 scripts/sync-youtube.py --channel @EarthlyTech --source youtube-earthly
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-youtube.py --channel @EarthlyTech --source youtube-earthly
 
 # Pull PulumiTV videos featuring Adam.
 # Auto-detects videos with "Adam Gordon Bell" in description; merges with
 # manually curated IDs from config/youtube-pulumi-picks.txt.
 sync-youtube-pulumi:
-    @python3 scripts/sync-youtube-pulumi.py
+    @uv run -q --no-project --with pyyaml python3 scripts/sync-youtube-pulumi.py
 
 # Sync active sources only (Adam still publishes to these).
+# Pulumi blog/PulumiTV froze when Adam left Pulumi (2026-11); they're in sync-backfill now.
 # Frozen sources (Earthly blog/YouTube, SE Radio, SE Daily) are one-time backfills —
 # re-run their individual recipes manually if needed.
-sync: sync-corecursive sync-newsletters sync-pulumi-blog sync-youtube-pulumi
+sync: sync-corecursive sync-newsletters
 
 # Backfill every frozen source from scratch — only need to run once.
-sync-backfill: sync-earthly-blog sync-se-radio sync-se-daily sync-youtube-earthly
+sync-backfill: sync-earthly-blog sync-se-radio sync-se-daily sync-youtube-earthly sync-pulumi-blog sync-youtube-pulumi
 
 # Build the site locally
 build: sync

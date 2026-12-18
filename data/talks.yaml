@@ -5,6 +5,19 @@
 
 items:
 - type: talk
+  title: I Built an AI Chief of Staff, and It Crashed at 4:30 AM
+  date: '2027-04-01'
+  url: https://www.socallinuxexpo.org/scale/24x
+  venue: SCaLE 24x
+  location: Pasadena, CA
+  format: 45 min · FOSS@Home
+  description: A self-built morning-brief pipeline that reads email, Slack, GitHub and the calendar, how it works, and what happened the morning it didn't run.
+  tags:
+  - ai
+  - agents
+  - open-source
+  source: curated
+- type: talk
   title: 'When AI Agents Touch Real Infrastructure: Five War Stories'
   date: '2027-02-26'
   url: https://confoo.ca/en/2027/session/when-ai-agents-touch-real-infrastructure-five-war-stories
